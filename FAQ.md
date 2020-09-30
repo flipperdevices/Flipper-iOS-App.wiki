@@ -1,5 +1,3 @@
-# FAQ
-
 ### What is this project about?
 This is the [Flipper family devices](https://flipperzero.one) companion app for Apple platforms.
 
